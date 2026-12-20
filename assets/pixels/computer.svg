@@ -1,5 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" role="img">
 <title>computer</title>
+<style>
+    .wink,.glint {opacity:0}
+    @media (prefers-reduced-motion:no-preference) {
+        .wink {animation:wink 7s ease-in-out infinite;transform-origin:bottom}
+        @keyframes wink {0%,30%,34%,100%{opacity:0} 31%,33%{opacity:1}}
+    }
+    </style>
+<g>
 <g transform="translate(0 0) scale(1)">
 <path fill="#29203f" d="M2 0h12v1H2ZM1 1h1v1H1ZM14 1h1v1H14ZM1 2h1v1H1ZM3 2h10v1H3ZM14 2h1v1H14ZM1 3h1v1H1ZM3 3h1v1H3ZM12 3h1v1H12ZM14 3h1v1H14ZM1 4h1v1H1ZM3 4h1v1H3ZM12 4h1v1H12ZM14 4h1v1H14ZM1 5h1v1H1ZM3 5h1v1H3ZM12 5h1v1H12ZM14 5h1v1H14ZM1 6h1v1H1ZM3 6h1v1H3ZM12 6h1v1H12ZM14 6h1v1H14ZM1 7h1v1H1ZM3 7h1v1H3ZM12 7h1v1H12ZM14 7h1v1H14ZM1 8h1v1H1ZM3 8h1v1H3ZM12 8h1v1H12ZM14 8h1v1H14ZM1 9h1v1H1ZM3 9h10v1H3ZM14 9h1v1H14ZM1 10h1v1H1ZM14 10h1v1H14ZM1 11h1v1H1ZM14 11h1v1H14ZM2 12h12v1H2ZM1 13h1v1H1ZM14 13h1v1H14ZM0 14h16v1H0Z"/>
 <path fill="#7b629f" d="M9 10h3v1H9ZM2 13h12v1H2Z"/>
@@ -8,4 +16,6 @@
 <path fill="#65d7b7" d="M4 3h1v1H4ZM5 4h1v1H5ZM8 4h1v1H8ZM5 6h1v1H5ZM10 6h1v1H10ZM6 7h4v1H6Z"/>
 <path fill="#469990" d="M5 3h7v1H5ZM4 4h1v1H4ZM6 4h2v1H6ZM9 4h3v1H9ZM4 5h8v1H4ZM4 6h1v1H4ZM6 6h4v1H6ZM11 6h1v1H11ZM4 7h2v1H4ZM10 7h2v1H10ZM4 8h8v1H4Z"/>
 </g>
+</g>
+<path class="wink" fill="#469990" d="M8 4h2v1H8Z"/>
 </svg>

@@ -20,7 +20,7 @@ rand = rng.randint
 pick = rng.choice
 
 
-def lettering(name, text, x, baseline, width, color, shadow=None):
+def lettering(name, text, x, baseline, width, color, shadow=None, *, key=None):
     font = TTFont(Path(sys.argv[1]) / f"{name}-Bold.ttf")
     glyphs = font.getGlyphSet()
     pen = SVGPathPen(glyphs)
@@ -36,7 +36,7 @@ def lettering(name, text, x, baseline, width, color, shadow=None):
         length += glyph.width
         pen = SVGPathPen(glyphs)
     k = width / length
-    key = "word" + str(baseline)
+    key = key or "word" + str(baseline)
     add(
         f'<defs><g id="{key}" transform="scale({k:.6f} {-k:.6f})">{"".join(parts)}</g></defs>'
     )
@@ -198,6 +198,47 @@ def twin(x):
     add("</g>")
 
 
+def typewriter():
+    # Keep a complete line when the viewer prefers less motion or disables CSS.
+    lines = ("Code / Design / Film", "Computer Science", "Universiti Malaya")
+    styles = []
+    for i, line in enumerate(lines):
+        width = round(179 * len(line) / len(lines[0]))
+        delay = 5 * i - 1.6
+        styles.append(f"""
+        .type{i} .mask {{animation: line{i} 15s {delay}s steps({len(line)}) infinite}}
+        .type{i} .caret {{animation: move{i} 15s {delay}s steps({len(line)}) infinite, blink 1s steps(1) infinite}}
+        @keyframes line{i} {{
+            0%,32%,100% {{transform:scaleX(0)}}
+            10%,28% {{transform:scaleX(1)}}
+        }}
+        @keyframes move{i} {{
+            0%,32%,100% {{transform:translateX(0)}}
+            10%,28% {{transform:translateX({width}px)}}
+        }}""")
+    add(
+        """<style>
+        .type1,.type2,.caret {opacity:0}
+        @media (prefers-reduced-motion:no-preference) {
+            .type0,.type1,.type2 {opacity:1}
+            .mask {transform-box:fill-box;transform-origin:left;transform:scaleX(0)}
+            .caret {opacity:1}
+            @keyframes blink {50%{opacity:0}}
+"""
+        + "".join(styles)
+        + "}</style>"
+    )
+    for i, line in enumerate(lines):
+        width = round(179 * len(line) / len(lines[0]))
+        add(
+            f'<g class="type{i}"><clipPath id="typing{i}"><rect class="mask" x="24" y="71" width="{width + 5}" height="22"/></clipPath><g clip-path="url(#typing{i})">'
+        )
+        lettering(
+            "Silkscreen", line, 24, 87, width, "#ffdfc4", "#472651", key=f"line{i}"
+        )
+        add('<path class="caret" fill="#ffedbd" d="M25 77h3v12h-3Z"/></g></g>')
+
+
 def hero():
     start("Tan Ted Hang · Kuala Lumpur at dusk", 168)
     add(MOTION)
@@ -339,7 +380,7 @@ def hero():
     for x, y in [(277, 64), (285, 59), (291, 67)]:
         sprite(x, y, "kk...kk ..k.k.. ...k...", {"k": "#512d55"})
     lettering("PixelifySans", "Tan Ted Hang", 22, 65, 217, WHITE, "#32214c")
-    lettering("Silkscreen", "Code / Design / Film", 24, 87, 179, "#ffdfc4", "#472651")
+    typewriter()
     save("kuala-lumpur")
 
 
@@ -555,6 +596,25 @@ celestial()
 
 def icon(name, rows):
     start(name, 16, width=16)
+    # Short, infrequent accents keep moving parts away from the body copy.
+    motion = {
+        "computer": ("wink", "0%,30%,34%,100%{opacity:0} 31%,33%{opacity:1}"),
+        "camera": ("glint", "0%,55%,68%,100%{opacity:0} 60%{opacity:1}"),
+        "folder": (
+            "peek",
+            "0%,70%,86%,100%{transform:translateY(0)} 76%,80%{transform:translateY(-2px)}",
+        ),
+        "chart": ("grow", "0%,12%,100%{transform:scaleY(1)} 6%{transform:scaleY(.67)}"),
+    }
+    effect, steps = motion[name]
+    add(f"""<style>
+    .wink,.glint {{opacity:0}}
+    @media (prefers-reduced-motion:no-preference) {{
+        .{effect} {{animation:{effect} 7s ease-in-out infinite;transform-origin:bottom}}
+        @keyframes {effect} {{{steps}}}
+    }}
+    </style>""")
+    add('<g class="grow">' if name == "chart" else "<g>")
     sprite(
         0,
         0,
@@ -570,6 +630,13 @@ def icon(name, rows):
             "s": "#469990",
         },
     )
+    add("</g>")
+    if name == "computer":
+        add('<path class="wink" fill="#469990" d="M8 4h2v1H8Z"/>')
+    elif name == "camera":
+        add('<path class="glint" fill="#fffde0" d="M12 0h1v2h2v1h-2v2h-1V3h-2V2h2Z"/>')
+    elif name == "folder":
+        add('<path class="peek" fill="#fff2cc" stroke="#29203f" d="M3 7V5h10v2Z"/>')
     save(name)
 
 

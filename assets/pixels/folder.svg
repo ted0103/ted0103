@@ -1,9 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" role="img">
 <title>folder</title>
+<style>
+    .wink,.glint {opacity:0}
+    @media (prefers-reduced-motion:no-preference) {
+        .peek {animation:peek 7s ease-in-out infinite;transform-origin:bottom}
+        @keyframes peek {0%,70%,86%,100%{transform:translateY(0)} 76%,80%{transform:translateY(-2px)}}
+    }
+    </style>
+<g>
 <g transform="translate(0 0) scale(1)">
 <path fill="#29203f" d="M1 2h6v1H1ZM0 3h1v1H0ZM7 3h1v1H7ZM0 4h1v1H0ZM8 4h7v1H8ZM0 5h1v1H0ZM15 5h1v1H15ZM0 6h1v1H0ZM3 6h11v1H3ZM15 6h1v1H15ZM0 7h1v1H0ZM2 7h1v1H2ZM14 7h2v1H14ZM0 8h2v1H0ZM15 8h1v1H15ZM0 9h1v1H0ZM15 9h1v1H15ZM0 10h1v1H0ZM15 10h1v1H15ZM0 11h1v1H0ZM15 11h1v1H15ZM0 12h1v1H0ZM15 12h1v1H15ZM1 13h14v1H1Z"/>
 <path fill="#eb7d91" d="M2 6h1v1H2ZM14 6h1v1H14Z"/>
 <path fill="#fff2cc" d="M2 3h5v1H2ZM3 7h11v1H3Z"/>
 <path fill="#ffcb6d" d="M1 3h1v1H1ZM1 4h7v1H1ZM1 5h14v1H1ZM1 6h1v1H1ZM1 7h1v1H1ZM2 8h13v1H2ZM1 9h14v1H1ZM1 10h14v1H1ZM1 11h14v1H1ZM1 12h14v1H1Z"/>
 </g>
+</g>
+<path class="peek" fill="#fff2cc" stroke="#29203f" d="M3 7V5h10v2Z"/>
 </svg>

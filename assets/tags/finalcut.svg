@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="139" height="42" viewBox="0 0 139 42" role="img">
+<title>Final Cut Pro</title>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+ .key {animation:lift 8s 4.29s ease-in-out infinite}
+ .light {animation:shine 8s 4.29s ease-out infinite}
+ @keyframes lift {0%,10%,100%{transform:translateY(0)} 4%{transform:translateY(-2.5px)}}
+ @keyframes shine {0%{transform:translateX(0)} 12%,100%{transform:translateX(209px)}}
+}
+</style>
+<defs>
+ <linearGradient id="face" x2="0" y2="1"><stop stop-color="#ffe794"/><stop offset="1" stop-color="#ffca61"/></linearGradient>
+ <clipPath id="rim"><rect x="2" y="4" width="135" height="30" rx="10"/></clipPath>
+</defs>
+<g class="key">
+ <rect x="1" y="7" width="137" height="32" rx="11" fill="#d88846" stroke="#211c39" stroke-width="2"/>
+ <rect x="1" y="3" width="137" height="32" rx="11" fill="url(#face)" stroke="#211c39" stroke-width="2"/>
+ <g clip-path="url(#rim)">
+  <path d="M3 8Q4 5 9 5H130Q135 5 136 8" fill="none" stroke="#fff" stroke-width="2" opacity=".65"/>
+  <path class="light" fill="#fff" opacity=".48" d="M-34 1h12l-17 36h-12zm17 0h4l-17 36h-4z"/>
+ </g>
+ <g transform="translate(9 9)"><rect y="5" width="20" height="14" rx="2" fill="#242338"/><path stroke-width="4" stroke="#f8eef0" d="M0 4L20 2M0 8h20"/><path stroke-width="4" stroke="#242338" stroke-dasharray="3 3" d="M0 4L20 2M0 8h20"/><path fill="#fa6582" d="M1 10h3v8h-3z"/><path fill="#ff9d32" d="M4 10h3v8h-3z"/><path fill="#efd94d" d="M7 10h3v8h-3z"/><path fill="#53d59a" d="M10 10h3v8h-3z"/><path fill="#4f8df5" d="M13 10h3v8h-3z"/><path fill="#c559db" d="M16 10h3v8h-3z"/></g>
+ <text x="35" y="24" fill="#211c39" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="14">Final Cut Pro</text>
+</g>
+</svg>

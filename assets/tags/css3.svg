@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="42" viewBox="0 0 80 42" role="img">
+<title>CSS</title>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+ .key {animation:lift 8s 2.0s ease-in-out infinite}
+ .light {animation:shine 8s 2.0s ease-out infinite}
+ @keyframes lift {0%,10%,100%{transform:translateY(0)} 4%{transform:translateY(-2.5px)}}
+ @keyframes shine {0%{transform:translateX(0)} 12%,100%{transform:translateX(150px)}}
+}
+</style>
+<defs>
+ <linearGradient id="face" x2="0" y2="1"><stop stop-color="#bceaff"/><stop offset="1" stop-color="#96d1ff"/></linearGradient>
+ <clipPath id="rim"><rect x="2" y="4" width="76" height="30" rx="10"/></clipPath>
+</defs>
+<g class="key">
+ <rect x="1" y="7" width="78" height="32" rx="11" fill="#638fdd" stroke="#211c39" stroke-width="2"/>
+ <rect x="1" y="3" width="78" height="32" rx="11" fill="url(#face)" stroke="#211c39" stroke-width="2"/>
+ <g clip-path="url(#rim)">
+  <path d="M3 8Q4 5 9 5H71Q76 5 77 8" fill="none" stroke="#fff" stroke-width="2" opacity=".65"/>
+  <path class="light" fill="#fff" opacity=".48" d="M-34 1h12l-17 36h-12zm17 0h4l-17 36h-4z"/>
+ </g>
+ <g transform="translate(9 9) scale(.15625)"><path fill="#1572B6" d="M18.814 114.123L8.76 1.352h110.48l-10.064 112.754-45.243 12.543-45.119-12.526z"/><path fill="#33A9DC" d="M64.001 117.062l36.559-10.136 8.601-96.354h-45.16v106.49z"/><path fill="#fff" d="M64.001 51.429h18.302l1.264-14.163H64.001V23.435h34.682l-.332 3.711-3.4 38.114h-30.95V51.429z"/><path fill="#EBEBEB" d="M64.083 87.349l-.061.018-15.403-4.159-.985-11.031H33.752l1.937 21.717 28.331 7.863.063-.018v-14.39z"/><path fill="#fff" d="M81.127 64.675l-1.666 18.522-15.426 4.164v14.39l28.354-7.858.208-2.337 2.406-26.881H81.127z"/><path fill="#EBEBEB" d="M64.048 23.435v13.831H30.64l-.277-3.108-.63-7.012-.331-3.711h34.646zm-.047 27.996v13.831H48.792l-.277-3.108-.631-7.012-.33-3.711h16.447z"/></g>
+ <text x="35" y="24" fill="#211c39" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="14">CSS</text>
+</g>
+</svg>

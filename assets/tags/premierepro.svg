@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="42" viewBox="0 0 140 42" role="img">
+<title>Premiere Pro</title>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+ .key {animation:lift 8s 4.1s ease-in-out infinite}
+ .light {animation:shine 8s 4.1s ease-out infinite}
+ @keyframes lift {0%,10%,100%{transform:translateY(0)} 4%{transform:translateY(-2.5px)}}
+ @keyframes shine {0%{transform:translateX(0)} 12%,100%{transform:translateX(210px)}}
+}
+</style>
+<defs>
+ <linearGradient id="face" x2="0" y2="1"><stop stop-color="#dfceff"/><stop offset="1" stop-color="#c2adff"/></linearGradient>
+ <clipPath id="rim"><rect x="2" y="4" width="136" height="30" rx="10"/></clipPath>
+</defs>
+<g class="key">
+ <rect x="1" y="7" width="138" height="32" rx="11" fill="#9473df" stroke="#211c39" stroke-width="2"/>
+ <rect x="1" y="3" width="138" height="32" rx="11" fill="url(#face)" stroke="#211c39" stroke-width="2"/>
+ <g clip-path="url(#rim)">
+  <path d="M3 8Q4 5 9 5H131Q136 5 137 8" fill="none" stroke="#fff" stroke-width="2" opacity=".65"/>
+  <path class="light" fill="#fff" opacity=".48" d="M-34 1h12l-17 36h-12zm17 0h4l-17 36h-4z"/>
+ </g>
+ <g transform="translate(9 9) scale(.15625)"><path fill="#2A0634" d="M0 0h128v128H0z"/><path fill="#E976B9" d="M0 0v128h128V0H0zm123 123H5V5h118v118z"/><path fill="#E976B9" d="M69 47.1c-.1-9.4-7.8-16.9-17.2-16.8H33.3v58.5h9.6V67.5h8.3C61 67.4 69 59.3 69 49.4v-2.3zm-9.6 3c0 5-4.1 9.1-9.1 9.1h-7.4V38.5h7.4c5 0 9.1 4.1 9.1 9.1v2.5zM77.1 88.8V48.9s10.2-5.1 20.2-3.8v8.3s-7 0-10.1 1.3v34.2H77.1z"/></g>
+ <text x="35" y="24" fill="#211c39" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="14">Premiere Pro</text>
+</g>
+</svg>

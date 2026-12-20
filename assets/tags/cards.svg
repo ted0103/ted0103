@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="83" height="42" viewBox="0 0 83 42" role="img">
+<title>Draw</title>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+ .key {animation:lift 8s 1.81s ease-in-out infinite}
+ .light {animation:shine 8s 1.81s ease-out infinite}
+ @keyframes lift {0%,10%,100%{transform:translateY(0)} 4%{transform:translateY(-2.5px)}}
+ @keyframes shine {0%{transform:translateX(0)} 12%,100%{transform:translateX(153px)}}
+}
+</style>
+<defs>
+ <linearGradient id="face" x2="0" y2="1"><stop stop-color="#dfceff"/><stop offset="1" stop-color="#c2adff"/></linearGradient>
+ <clipPath id="rim"><rect x="2" y="4" width="79" height="30" rx="6"/></clipPath>
+</defs>
+<g class="key">
+ <rect x="1" y="7" width="81" height="32" rx="7" fill="#9473df" stroke="#211c39" stroke-width="2"/>
+ <rect x="1" y="3" width="81" height="32" rx="7" fill="url(#face)" stroke="#211c39" stroke-width="2"/>
+ <g clip-path="url(#rim)">
+  <path d="M3 8Q4 5 9 5H74Q79 5 80 8" fill="none" stroke="#fff" stroke-width="2" opacity=".65"/>
+  <path class="light" fill="#fff" opacity=".48" d="M-34 1h12l-17 36h-12zm17 0h4l-17 36h-4z"/>
+ </g>
+ <path transform="translate(9 9)" d="M10 1l2 6 6 3-6 2-2 7-2-7-6-2 6-3z" fill="none" stroke="#211c39" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="35" y="24" fill="#211c39" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="14">Draw</text>
+</g>
+</svg>
