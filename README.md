@@ -9,38 +9,38 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/VIEW_PORTFOLIO-9FD8FF?style=for-the-badge&logo=safari&logoColor=071A39)](https://ted0103.github.io/) [![GitHub](https://img.shields.io/badge/GITHUB-071A39?style=for-the-badge&logo=github&logoColor=F8F6EE)](https://github.com/ted0103) [![Email](https://img.shields.io/badge/EMAIL_TED-10294B?style=for-the-badge&logo=gmail&logoColor=F8F6EE)](mailto:tedhangtan@gmail.com) [![Instagram](https://img.shields.io/badge/INSTAGRAM-D4B06A?style=for-the-badge&logo=instagram&logoColor=071A39)](https://www.instagram.com/_hwalker_1/)
+[![Portfolio](https://img.shields.io/badge/VIEW_PORTFOLIO-9FD8FF?style=for-the-badge&logo=safari&logoColor=071A39)](https://ted0103.github.io/) [![Email](https://img.shields.io/badge/EMAIL_TED-10294B?style=for-the-badge&logo=gmail&logoColor=F8F6EE)](mailto:tedhangtan@gmail.com) [![Instagram](https://img.shields.io/badge/INSTAGRAM-D4B06A?style=for-the-badge&logo=instagram&logoColor=071A39)](https://www.instagram.com/_hwalker_1/)
 
 </div>
 
 ## `01 / PROFILE`
 
-I’m Ted, an Information Systems and AI student in Malaysia. I build where technology, design, and people meet—turning complex ideas into systems that feel clear, useful, and human.
+I’m Ted. I study **Computer Science (Information Systems) at Universiti Malaya** and build web apps and tools for developers.
 
-Chairing a society taught me that direction matters, but people matter more. I bring that into every project: listen closely, make the goal visible, and help the team move together.
+Which photos would you keep if you had one minute to tell the story of your month? I built [Everlife](https://ted0103.github.io/everlife/) to try it with my own camera roll.
 
-`GOLD MEDAL · AI VIDEO PROJECT` · `SOCIETY CHAIRPERSON` · `SCHOOL + STATE EVENT COORDINATION` · `DEBATE + CHESS`
+I lead publicity for **PEKOM** and build with **GDG on Campus UM**. [More about me ↗](https://ted0103.github.io/about/)
 
-> **NEXT EXPERIMENT** — I’m exploring AI-assisted tools that make difficult ideas easier to understand. The next build starts with a human problem, not a feature list.
-
-## `02 / FEATURED SYSTEMS`
+## `02 / PROJECTS`
 
 <table role="presentation" width="100%">
   <tr>
     <td width="50%" valign="top" align="center">
-      <img width="240" src="./assets/profile/questmark-banner.webp" alt="QuestMark liquid-glass globe surrounded by communication, courage, and observation skill signals" />
-      <h3>QuestMark</h3>
-      <p>A private-by-default PWA that turns real-world missions into evidence-backed skills, XP, achievements, and Proof Cards.</p>
-      <p><kbd>REAL-WORLD QUESTS</kbd><br/><kbd>OFFLINE PWA</kbd></p>
-      <p><a href="https://ted0103.github.io/questmark/"><strong>Open system ↗</strong></a>· <a href="https://github.com/ted0103/questmark"><strong>Source</strong></a></p>
+      <a href="https://ted0103.github.io/everlife/"><img width="340" src="./assets/profile/everlife.webp" alt="Open Everlife, a private photo journal" /></a>
+      <h3>Everlife</h3>
+      <p>Turn a month of photos into a short film. The originals stay in your browser.</p>
+      <kbd>React</kbd> <kbd>TypeScript</kbd>
     </td>
     <td width="50%" valign="top" align="center">
-      <img width="240" src="./assets/profile/celestial-archive.svg" alt="The Celestial Archive, a bilingual local-first reflection system" />
-      <h3>Celestial Archive · 天穹秘典</h3>
-      <p>A bilingual, local-first 78-card reflection experience designed as a calm and private space across mobile and desktop.</p>
-      <p><kbd>78 CARDS</kbd><br/><kbd>LOCAL-FIRST</kbd></p>
-      <p><a href="https://ted0103.github.io/celestial-archive/"><strong>Open system ↗</strong></a> · <a href="https://github.com/ted0103/celestial-archive"><strong>Source</strong></a></p>
+      <a href="https://ted0103.github.io/celestial-archive/"><img width="340" src="./assets/profile/celestial-home.webp" alt="Open Celestial Archive · 天穹秘典" /></a>
+      <h3>Celestial Archive</h3>
+      <p>Draw from a deck of 78 tarot cards and read each one in English or Chinese.</p>
+      <kbd>JavaScript</kbd> <kbd>Offline</kbd>
     </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://ted0103.github.io/everlife/"><strong>Live ↗</strong></a> · <a href="https://github.com/ted0103/everlife">Code</a></td>
+    <td align="center"><a href="https://ted0103.github.io/celestial-archive/"><strong>Live ↗</strong></a> · <a href="https://github.com/ted0103/celestial-archive">Code</a></td>
   </tr>
 </table>
 
@@ -51,13 +51,13 @@ Chairing a society taught me that direction matters, but people matter more. I b
     <td width="50%" valign="middle" align="center">
       <img width="72" src="./assets/profile/ai-project-checkpoint-logo.png" alt="" /><br/>
       <strong>Project Checkpoint</strong><br/>
-      <sub>Portable, integrity-checked Git handoffs for AI coding tasks.</sub><br/><br/>
+      <sub>Save the state of a Git project so another coding agent can pick up where you left off.</sub><br/><br/>
       <a href="https://github.com/ted0103/ai-project-checkpoint"><strong>Repository ↗</strong></a>
     </td>
     <td width="50%" valign="middle" align="center">
       <img width="72" src="./assets/profile/review-money-movement-logo.png" alt="" /><br/>
       <strong>Review Money Movement</strong><br/>
-      <sub>Evidence-first review for code that changes financial state.</sub><br/><br/>
+      <sub>Review payment code for duplicate charges, rounding errors and failed transfers.</sub><br/><br/>
       <a href="https://github.com/ted0103/review-money-movement"><strong>Repository ↗</strong></a>
     </td>
   </tr>
@@ -66,40 +66,26 @@ Chairing a society taught me that direction matters, but people matter more. I b
       <br/>
       <img width="104" src="./assets/profile/callneuron-logo.png" alt="CallNeuron phone handset and connected neural nodes logo" /><br/>
       <strong>CallNeuron</strong><br/>
-      <sub>Consent-first CALL-E scholarship outreach with an explicit human handoff.</sub><br/><br/>
+      <sub>A phone assistant for scholarship outreach that asks for consent and hands off to a person.</sub><br/><br/>
       <a href="https://github.com/ted0103/awesome-phone-call-agents/tree/feat/call-neuron/apps/typescript/call-neuron"><strong>Source ↗</strong></a> · <a href="https://call-neuron-preview.pages.dev/"><strong>Open live</strong></a>
     </td>
     <td width="50%" valign="middle" align="center">
       <br/>
       <img width="132" src="./assets/profile/find-my-files-logo.png" alt="Find My Files folder, magnifier, and connected search-path logo" /><br/>
       <strong>Find My Files</strong><br/>
-      <sub>Local-only macOS file discovery with scoped search and read-only reports.</sub><br/><br/>
+      <sub>Search selected Mac folders and spot duplicate files without changing them.</sub><br/><br/>
       <a href="https://github.com/ted0103/find-my-files"><strong>Repository ↗</strong></a>
     </td>
   </tr>
 </table>
 
-## `04 / CAPABILITIES`
+## `04 / TOOLKIT`
 
-<div align="center">
+**Languages** &nbsp; Java · Python · TypeScript · JavaScript · SQL
 
-### Languages
+**Web development** &nbsp; React · Astro · Node.js · HTML · CSS · GitHub Actions
 
-<img src="https://skillicons.dev/icons?i=python,js,html,css,mysql&theme=dark" alt="Python, JavaScript, HTML, CSS, and MySQL" />
-
-### Development
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,vscode,git,github&theme=dark" alt="React, Node.js, Visual Studio Code, Git, and GitHub" />
-
-### Design & Creative Tools
-
-<img src="https://skillicons.dev/icons?i=figma,ps,pr&theme=dark" alt="Figma, Adobe Photoshop, and Adobe Premiere Pro" />
-
-`SQL` · `FINAL CUT PRO` · `FUJIFEED`
-
-</div>
-
-I use code to make ideas work and creative tools to make them understood. The toolkit will change as I learn; the goal stays the same—choose what helps the idea communicate clearly.
+**Design and film** &nbsp; Figma · Photoshop · Premiere Pro · Final Cut Pro
 
 ## `05 / ACTIVITY`
 
