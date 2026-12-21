@@ -6,9 +6,16 @@
   <a href="https://www.instagram.com/_hwalker_1/"><img height="36" src="./assets/tags/social.svg" alt="Instagram" /></a>
 </p>
 
-**Hi, I’m Ted.** I study Computer Science (Information Systems) at **Universiti Malaya**. I build web apps and developer tools, shoot photos and edit films.
+<h3 align="center">I build apps and developer&nbsp;tools.</h3>
+<p align="center">
+  I study Computer Science (Information Systems) at <strong>Universiti Malaya</strong>.<br/>
+  I also shoot photos and edit films. <a href="https://ted0103.github.io/about/">About me&nbsp;↗</a>
+</p>
 
-I lead publicity for **PEKOM** and build with **GDG on Campus UM**. [More about me&nbsp;↗](https://ted0103.github.io/about/)
+<p align="center">
+  <a href="https://ted0103.github.io/about/#work"><img width="380" src="./assets/campus/pekom.svg" alt="PEKOM · Publicity Director. I plan event publicity and help new members settle into the team." /></a>
+  <a href="https://ted0103.github.io/about/#work"><img width="380" src="./assets/campus/gdg.svg" alt="Google Developer Groups on Campus UM · Full Stack Developer, Core Team. I prepare workshop materials on UI design and AI-assisted coding." /></a>
+</p>
 
 ## <img src="./assets/pixels/computer.svg" width="28" align="absmiddle" alt="" /> Skills
 
@@ -51,7 +58,7 @@ I lead publicity for **PEKOM** and build with **GDG on Campus UM**. [More about 
 
 <a href="https://ted0103.github.io/celestial-archive/"><img width="100%" src="./assets/pixels/celestial.svg" alt="Explore Celestial Archive · 天穹秘典" /></a>
 
-**Celestial Archive · 天穹秘典** offers all 78 tarot cards in English and Chinese, even offline.
+**Celestial Archive · 天穹秘典** lets you shuffle 78 tarot cards with a wave of your hand. Readings are available offline in English and Chinese.
 
 <p>
   <a href="https://ted0103.github.io/celestial-archive/"><img height="36" src="./assets/tags/cards.svg" alt="Draw a card" /></a>
@@ -62,16 +69,16 @@ I lead publicity for **PEKOM** and build with **GDG on Campus UM**. [More about 
 ## <img src="./assets/pixels/folder.svg" width="28" align="absmiddle" alt="" /> Open source
 
 <a href="https://github.com/ted0103/find-my-files"><img height="36" align="absmiddle" src="./assets/tags/search.svg" alt="Find My Files" /></a><br/>
-Find missing files and exact duplicates on a Mac without changing them.
+Search your Mac for missing files and exact duplicates.
 
 <a href="https://github.com/ted0103/ai-project-checkpoint"><img height="36" align="absmiddle" src="./assets/tags/save.svg" alt="AI Project Checkpoint" /></a><br/>
-Save a Git project’s working state for the next coding agent.
+Save where you left off in Git so another coding agent can take over.
 
 <a href="https://github.com/ted0103/review-money-movement"><img height="36" align="absmiddle" src="./assets/tags/money.svg" alt="Review Money Movement" /></a><br/>
 Check payment code for double charges and rounding errors.
 
 <a href="https://github.com/ted0103/awesome-phone-call-agents/tree/feat/call-neuron/apps/typescript/call-neuron"><img height="36" align="absmiddle" src="./assets/tags/call.svg" alt="CallNeuron" /></a><br/>
-A voice assistant for scholarship outreach with consent and human handoff. [Demo&nbsp;↗](https://call-neuron-preview.pages.dev/)
+A voice assistant for scholarship outreach. It asks for consent and can hand the call to a person. [Demo&nbsp;↗](https://call-neuron-preview.pages.dev/)
 
 ## <img src="./assets/pixels/chart.svg" width="28" align="absmiddle" alt="" /> GitHub activity
 
