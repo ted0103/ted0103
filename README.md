@@ -15,6 +15,7 @@
 <p align="center">
   <a href="https://ted0103.github.io/about/#work"><img width="380" src="./assets/campus/pekom.svg" alt="PEKOM · Publicity Director. I plan event publicity and help new members settle into the team." /></a>
   <a href="https://ted0103.github.io/about/#work"><img width="380" src="./assets/campus/gdg.svg" alt="Google Developer Groups on Campus UM · Full Stack Developer, Core Team. I prepare workshop materials on UI design and AI-assisted coding." /></a>
+  <a href="https://ted0103.github.io/about/#work"><img width="380" src="./assets/campus/umsu.svg" alt="UMSU FCSIT · Vice Head of Department, Student Affairs. Our team raises student concerns with the faculty and helps students find support." /></a>
 </p>
 
 ## <img src="./assets/pixels/computer.svg" width="28" align="absmiddle" alt="" /> Skills
@@ -48,7 +49,7 @@
 
 <a href="https://ted0103.github.io/everlife/"><img width="100%" src="./assets/pixels/everlife.svg" alt="Explore Everlife" /></a>
 
-**Everlife** turns a month of photos into a short film. Your photos stay in your browser.
+**Everlife** turns a month of photos into a short film. Originals stay in your browser. For an optional [AI story](https://ted0103.github.io/everlife/#chapter/ai-july), you review and approve the previews sent to ILMU.
 
 <p>
   <a href="https://ted0103.github.io/everlife/#memories/july"><img height="36" src="./assets/tags/demo.svg" alt="Try the Everlife demo" /></a>
